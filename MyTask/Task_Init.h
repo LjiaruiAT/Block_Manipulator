@@ -12,7 +12,9 @@
 #include "motorEx.h"
 #include "usart.h"
 #include "semphr.h"
+#include "rs485.h"
 void Task_Init(void);
 extern TaskHandle_t Block_Manipulator_Handle;
+extern TaskHandle_t Rs485_Task_Handle;
 #endif
 

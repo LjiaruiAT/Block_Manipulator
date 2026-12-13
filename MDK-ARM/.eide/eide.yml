@@ -73,6 +73,11 @@ virtualFolder:
             - path: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
             - path: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
           folders: []
+    - name: 485lib
+      files:
+        - path: ../485lib/rs485.c
+        - path: ../485lib/rs485.h
+      folders: []
     - name: MyLib
       files:
         - path: ../MyLib/CANDrive.c
@@ -116,6 +121,7 @@ targets:
         - ../Drivers/CMSIS/Include
         - ../MyLib
         - ../MyTask
+        - ../485lib
         - .cmsis/include
         - RTE/_Block_Manipulator
       libList: []

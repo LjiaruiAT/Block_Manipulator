@@ -10,17 +10,6 @@ int16_t motorCurrentBuf_1[4] = {0};
 int16_t motorCurrentBuf_2[4] = {0};
 volatile float now_deg[8];   /* 调试用，watch 里直接看 */
 
-typedef enum {
-    BR_GET_SCORE_IDLE = 0,
-    UP_67,
-	DOWN_67,
-	UP_45,
-	DOWN_45,
-	PULL_APART_3,
-	RETRACT_3,//6
-	TURN_12,
-	TURN_BACK_12,
-} BR_get_score_state_t;
 static void Manipulator_Config(void)
 {
     static const uint32_t id_tab[8] = { 0x201, 0x202, 0x203, 0x204,
@@ -97,6 +86,7 @@ send_rad[0] = turn_init_rad[0];
 send_rad[1] = turn_init_rad[1];
 }
 BR_get_score_state_t BR_get_score_state = BR_GET_SCORE_IDLE;
+
 void Block_Manipulator(void *pvParameters)
 {
     Manipulator_Config();
