@@ -1,0 +1,22 @@
+# Keil 编译产物
+MDK-ARM/Block_Manipulator/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.htm
+*.dep
+*.lnp
+*.map
+*.lst
+*.iex
+*.uvguix.*
+JLinkLog.txt
+
+# EIDE 编译产物
+MDK-ARM/build/
+
+# IDE
+.vscode/
+.idea/
